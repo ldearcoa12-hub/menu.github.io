@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Código QR de la carta</title>
+  <link rel="stylesheet" href="style.css">
+  <style>main{text-align:center;padding-top:30px}#codigo{display:inline-block;background:#fff;padding:24px;margin:16px}</style>
+</head>
+<body>
+  <main>
+    <h1>Escanea y pide</h1>
+    <label>Dirección de la carta <input id="url"></label>
+    <div id="codigo"></div><br>
+    <button class="enviar" id="bajar">Descargar QR</button>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="qr.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta del restaurante | Cartagena</title>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Yeseva+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="nombre"></h1>
+    <p>Cocina caribeña en Cartagena. Elige tus platos y envía el pedido por WhatsApp.</p>
+  </header>
+  <nav id="categorias" aria-label="Categorías"></nav>
+  <main id="menu"></main>
+
+  <button id="abrir" class="barra" hidden></button>
+
+  <dialog id="pedido">
+    <h2>Tu pedido</h2>
+    <ul id="lista"></ul>
+    <p class="total">Total: <strong id="total"></strong></p>
+    <form id="formulario">
+      <label>Tu nombre <input id="cliente" required></label>
+      <label>Mesa o dirección de entrega <input id="lugar" required></label>
+      <label>Notas (sin cebolla, forma de pago…) <textarea id="notas" rows="2"></textarea></label>
+      <button class="enviar">Enviar pedido por WhatsApp</button>
+      <button type="button" id="cerrar">Seguir mirando la carta</button>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
